@@ -1,0 +1,40 @@
+{
+  "token": {
+    "id": "solana",
+    "name": "Solana",
+    "symbol": "SOL",
+    "mint": null
+  },
+  "sources": {
+    "market": "CoinGecko public API (no key)",
+    "onchain": "Solana public RPC (no key, read-only)"
+  },
+  "checked_at_utc": "2026-12-06T02:19:51+00:00",
+  "market": {
+    "price_usd": 58.85,
+    "change_24h_pct": 4.79,
+    "change_7d_pct": -16.44,
+    "change_30d_pct": -34.67,
+    "volume_24h_usd": 6971258667.0,
+    "volume_7d_avg_daily_usd": 5851440361.69,
+    "volume_ratio_vs_7d_avg": 1.19,
+    "market_cap_usd": 34904237465.0,
+    "circulating_supply": 593057047.5522002,
+    "total_supply_coingecko": 638770997.2972921,
+    "price_7d_low_usd": 53.94687452133748,
+    "price_7d_high_usd": 73.87108239610538,
+    "ath_usd": 293.31,
+    "ath_distance_pct": -79.94,
+    "chart_days": 8,
+    "hypotheses": [
+      {
+        "label": "Rebound after weekly decline (hypothesis)",
+        "evidence": "Price is up 4.79% in 24h after falling -16.44% over 7d; a bounce inside a downtrend, not a confirmed reversal."
+      }
+    ]
+  },
+  "onchain": {
+    "available": false,
+    "reason": "No Solana mint for this token"
+  }
+}

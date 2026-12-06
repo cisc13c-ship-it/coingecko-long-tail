@@ -1,0 +1,49 @@
+{
+  "token": {
+    "id": "bonk",
+    "name": "Bonk",
+    "symbol": "BONK",
+    "mint": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263"
+  },
+  "sources": {
+    "market": "CoinGecko public API (no key)",
+    "onchain": "Solana public RPC (no key, read-only)"
+  },
+  "checked_at_utc": "2026-12-06T02:19:56+00:00",
+  "market": {
+    "price_usd": 1.76e-06,
+    "change_24h_pct": 3.65,
+    "change_7d_pct": -14.96,
+    "change_30d_pct": -38.9,
+    "volume_24h_usd": 29426266.0,
+    "volume_7d_avg_daily_usd": 29443813.06,
+    "volume_ratio_vs_7d_avg": 1.0,
+    "market_cap_usd": 154834121.0,
+    "circulating_supply": 87994262979493.45,
+    "total_supply_coingecko": 87994262984493.44,
+    "price_7d_low_usd": 1.632557076880011e-06,
+    "price_7d_high_usd": 2.2325841823329627e-06,
+    "ath_usd": 5.825e-05,
+    "ath_distance_pct": -96.98,
+    "chart_days": 8,
+    "hypotheses": [
+      {
+        "label": "Rebound after weekly decline (hypothesis)",
+        "evidence": "Price is up 3.65% in 24h after falling -14.96% over 7d; a bounce inside a downtrend, not a confirmed reversal."
+      },
+      {
+        "label": "Deep below all-time high (fact)",
+        "evidence": "Price is -96.98% below its all-time high of $0.00005825."
+      }
+    ]
+  },
+  "onchain": {
+    "available": true,
+    "mint": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
+    "total_supply": 87994262979493.45,
+    "supply_decimals": 5,
+    "holders_error": "Solana getTokenLargestAccounts failed on all endpoints: https://solana-rpc.publicnode.com -> HTTP 403",
+    "recent_tx_count": 10,
+    "latest_tx_time": 1796523595
+  }
+}
